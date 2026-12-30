@@ -1,0 +1,11 @@
+﻿# 내부 조사 자료는 공개 저장소에 포함하지 않음
+internal-research.md
+Assistant.md
+sso-internal.md
+
+# 로컬 인증 정보
+.env
+.env.*
+dist/
+node_modules/
+.wrangler/
