@@ -9,3 +9,7 @@ sso-internal.md
 dist/
 node_modules/
 .wrangler/
+
+# 채용 제출용 문서 (공개 승인 전)
+private/
+*.pdf
